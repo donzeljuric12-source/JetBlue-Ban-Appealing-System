@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JetBlue Airways - Ban Appeal</title>
+</head>
+
+<body style="font-family:Arial;background:#0033a0;color:white;padding:20px;">
+
+<h1>✈️ JetBlue Airways Ban Appeal Form</h1>
+<p>Please complete all fields accurately before submission.</p>
+
+<form action="https://formsubmit.co/donzeljuric12@gmail.com" method="POST">
+
+  <p>Discord Username</p>
+  <input type="text" name="Discord Username" required>
+
+  <p>Discord User ID</p>
+  <input type="text" name="Discord User ID" required>
+
+  <p>Roblox Username</p>
+  <input type="text" name="Roblox Username" required>
+
+  <p>Why were you banned?</p>
+  <textarea name="Ban Reason" required></textarea>
+
+  <p>Why should we unban you?</p>
+  <textarea name="Appeal Reason" required></textarea>
+
+  <br><br>
+
+  <button type="submit">Submit Appeal ✈️</button>
+
+</form>
+
+<br>
+<p style="font-size:12px;opacity:0.8;">
+JetBlue Airways Compliance Department
+</p>
+
+</body>
+</html>
